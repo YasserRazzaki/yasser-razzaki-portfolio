@@ -198,26 +198,48 @@ export default function Portfolio() {
             </p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
               <ProjectCard
+                title="DevTrackr"
+                description="Plateforme d'analyse de dépôts GitHub assistée par IA : audit automatisé, suivi de progression et recommandations d'amélioration."
+                tags={["Next.js", "API GitHub", "Grok"]}
+                imageUrl="/qt.png?height=300&width=500"
+                demoUrl="https://v0-devtrackr.vercel.app"
+              />
+              <ProjectCard
+                title="BonsComptes"
+                description="Application de gestion de dépenses partagées avec optimisation des remboursements, répartitions personnalisées et calculs précis au centime."
+                tags={["Next.js", "TypeScript", "PostgreSQL", "Supabase"]}
+                imageUrl="/educonnect.png?height=400&width=500"
+                demoUrl="https://projet-bonscomptes.vercel.app/"
+              />
+              <ProjectCard
+                title="CVMatch"
+                description="Outil d'optimisation de CV par analyse sémantique : extraction de mots-clés, calcul de compatibilité et adaptation du contenu."
+                tags={["Next.js", "TypeScript", "Gemini"]}
+                imageUrl="/qt.png?height=300&width=500"
+                demoUrl="https://candidat-three.vercel.app"
+              />
+              <ProjectCard
+                title="Le Krabs"
+                description="Application de découverte d'enseignes à Montpellier pour les étudiants, avec carte interactive, recherche par catégories et portail d'administration."
+                tags={["Angular", "Ionic", "TypeScript", "Supabase"]}
+                imageUrl="/karabs.png?height=300&width=500"
+                codeUrl="https://github.com/YasserRazzaki/krabs-frontend"
+                demoUrl="https://krabs-frontend.vercel.app/"
+              />
+              <ProjectCard
                 title="QT Robot"
-                description="Réalisation d'un robot qui fait les opérations mathématiques à deux termes pour des enfants de 6 à 10 ans."
-                tags={["Next.js", "Typescript", "Tailwind CSS"]}
+                description="Robot éducatif qui aide les enfants de 6 à 10 ans à pratiquer les opérations mathématiques à deux termes."
+                tags={["Next.js", "TypeScript", "Tailwind CSS"]}
                 imageUrl="/qt.png?height=300&width=500"
                 codeUrl="https://github.com/YasserRazzaki/qt-robot-math"
                 demoUrl="https://v0-qt-robot-project.vercel.app/"
               />
               <ProjectCard
                 title="EduConnect"
-                description="Conception d'une application mobile avec Java et XML pour Android. EduConnect est similaire à Moodle ou Pronote, avec plusieurs fonctionnalités allant de la consultation des cours au dépôt des devoirs"
-                tags={["Java", "Mobile", "Android"]}
+                description="Application mobile Android inspirée de Moodle et Pronote, pour consulter les cours et déposer des devoirs."
+                tags={["Java", "XML", "Android"]}
                 imageUrl="/educonnect.png?height=400&width=500"
                 codeUrl="https://github.com/YasserRazzaki/EduConnect"
-              />
-              <ProjectCard
-                title="Le Karabs"
-                description="Création d'une application web hybride et responsive pour une association. Cette application est conçue pour les étudiants montpelliérains et rassemble les meilleurs endroits dans la ville pour faire plusieurs activités. "
-                tags={["Ionic", "Angular", "Symfony"]}
-                imageUrl="/karabs.png?height=300&width=500"
-                codeUrl="https://github.com/YasserRazzaki/karabs-front"
               />
             </div>
             <div className="flex justify-center pt-8">

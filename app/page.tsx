@@ -201,28 +201,28 @@ export default function Portfolio() {
                 title="DevTrackr"
                 description="Plateforme d'analyse de dépôts GitHub assistée par IA : audit automatisé, suivi de progression et recommandations d'amélioration."
                 tags={["Next.js", "API GitHub", "Grok"]}
-                imageUrl="/qt.png?height=300&width=500"
+                imageUrl="/devtracker.png?height=300&width=500"
                 demoUrl="https://v0-devtrackr.vercel.app"
               />
               <ProjectCard
                 title="BonsComptes"
                 description="Application de gestion de dépenses partagées avec optimisation des remboursements, répartitions personnalisées et calculs précis au centime."
                 tags={["Next.js", "TypeScript", "PostgreSQL", "Supabase"]}
-                imageUrl="/educonnect.png?height=400&width=500"
+                imageUrl="/les-bons-comptes.png?height=400&width=500"
                 demoUrl="https://projet-bonscomptes.vercel.app/"
               />
               <ProjectCard
                 title="CVMatch"
                 description="Outil d'optimisation de CV par analyse sémantique : extraction de mots-clés, calcul de compatibilité et adaptation du contenu."
                 tags={["Next.js", "TypeScript", "Gemini"]}
-                imageUrl="/qt.png?height=300&width=500"
+                imageUrl="/cv-match.png?height=300&width=500"
                 demoUrl="https://candidat-three.vercel.app"
               />
               <ProjectCard
                 title="Le Krabs"
                 description="Application de découverte d'enseignes à Montpellier pour les étudiants, avec carte interactive, recherche par catégories et portail d'administration."
                 tags={["Angular", "Ionic", "TypeScript", "Supabase"]}
-                imageUrl="/karabs.png?height=300&width=500"
+                imageUrl="/krabs.png?height=300&width=500"
                 codeUrl="https://github.com/YasserRazzaki/krabs-frontend"
                 demoUrl="https://krabs-frontend.vercel.app/"
               />
@@ -256,7 +256,7 @@ export default function Portfolio() {
           <div className="container space-y-8">
             <h2 className="text-3xl font-bold tracking-tight text-center">Technologies</h2>
             <p className="text-center text-muted-foreground max-w-2xl mx-auto">
-              Les technologies avec lesquelles je travaille au quotidien
+              Les technologies avec lesquelles je travaille au quotidien :
             </p>
             <TechCarousel />
           </div>
